@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#14532d"><meta name="description" content="RANNAGHOR — Cook, Share, Enjoy">
+  <title>RANNAGHOR</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="pot">🍲</span><span>RANNAGHOR</span></div><div class="head-actions"><button id="langBtn" class="ghost">বাংলা / EN</button><button id="accountBtn" class="primary">Login</button></div></header>
+<section class="hero"><div><p class="eyebrow">COOK • SHARE • ENJOY</p><h1 id="heroTitle">রান্নার আনন্দ সবার সাথে</h1><p id="heroSub">বিশ্বের নানা দেশের রেসিপি খুঁজুন, শিখুন এবং নিজের রান্না শেয়ার করুন।</p><div class="hero-actions"><button class="primary" id="exploreBtn">রেসিপি দেখুন</button><button class="outline" id="shareBtn">নিজের রেসিপি শেয়ার করুন</button></div></div><div class="hero-art">🥘<span>🌿</span></div></section>
+<main>
+  <section class="toolbar"><input id="search" placeholder="রেসিপি খুঁজুন / Search recipes"><select id="category"><option value="">সব ক্যাটাগরি</option><option>Breakfast</option><option>Lunch</option><option>Dinner</option><option>Dessert</option><option>Snacks</option></select></section>
+  <div class="section-head"><div><p class="eyebrow">DISCOVER</p><h2 id="recipesTitle">জনপ্রিয় রেসিপি</h2></div><span id="count" class="muted">0 recipes</span></div>
+  <div id="recipeGrid" class="grid"><div class="empty">রেসিপি লোড হচ্ছে…</div></div>
+  <section class="community"><div><p class="eyebrow">YOUR KITCHEN, YOUR STORY</p><h2>তোমার রান্নাও হতে পারে সবার প্রিয়!</h2><p>অ্যাকাউন্ট খুলে নিজের রেসিপি, ছবি ও রান্নার পদ্ধতি শেয়ার করো।</p></div><button class="primary" id="joinBtn">Join RANNAGHOR</button></section>
+</main>
+<footer>© <span id="year"></span> RANNAGHOR · Cook • Share • Enjoy</footer>
+<div id="modal" class="modal hidden"><div class="dialog"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
